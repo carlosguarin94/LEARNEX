@@ -1,0 +1,88 @@
+# Summary
+
+* [LEARNEX - Visión General](README.md) <!-- 👤 🎥 🎓 -->
+
+## 1. Introducción y Contexto
+* [1.1 ¿Qué es LEARNEX?](01-introduccion/que-es-learnex.md) <!-- 👤 🎥 🎓 -->
+* [1.2 Problema que resuelve](01-introduccion/problema-que-resuelve.md) <!-- 👤 -->
+* [1.3 Propuesta de valor Web3](01-introduccion/propuesta-valor-web3.md) <!-- 👤 🎥 -->
+* [1.4 Audiencias y usuarios clave](01-introduccion/audiencias-usuarios.md) <!-- 👤 🧩 -->
+
+## 2. Visión, Misión y Objetivos
+* [2.1 Visión a 3–5 años](02-vision/vision-largo-plazo.md) <!-- 👤 -->
+* [2.2 Misión y principios de diseño](02-vision/mision-principios.md) <!-- 👤 🧩 -->
+* [2.3 Objetivos estratégicos y metas](02-vision/objetivos-estrategicos.md) <!-- 👤 🧩 -->
+
+## 3. Modelo de Negocio y Monetización
+* [3.1 Estructura de planes (Free / Pro)](03-modelo-negocio/planes-precios.md) <!-- 👤 🎥 -->
+* [3.2 Fuentes de ingresos](03-modelo-negocio/fuentes-ingresos.md) <!-- 👤 -->
+* [3.3 Pagos cripto/fiat y liquidez global](03-modelo-negocio/pagos-y-cobros.md) <!-- 👤 🧑‍💻 -->
+* [3.4 Comparativa con Hotmart / Skool / Web2](03-modelo-negocio/comparativa-web2.md) <!-- 👤 -->
+
+## 4. Producto LEARNEX: Casos de Uso
+* [4.1 Para estudiantes](04-producto/casos-uso-estudiantes.md) <!-- 🎓 -->
+* [4.2 Para creadores](04-producto/casos-uso-creadores.md) <!-- 🎥 -->
+* [4.3 Para afiliados](04-producto/casos-uso-afiliados.md) <!-- 🎥 🧩 -->
+* [4.4 Para empresas y academias](04-producto/casos-uso-empresas.md) <!-- 👤 🧩 -->
+
+## 5. Arquitectura en TON y Telegram
+* [5.1 Visión general de la arquitectura](05-arquitectura/overview-arquitectura.md) <!-- 🧑‍💻 👤 -->
+* [5.2 Frontend WebApp](05-arquitectura/frontend-web.md) <!-- 🧑‍💻 -->
+* [5.3 Backend y servicios](05-arquitectura/backend-servicios.md) <!-- 🧑‍💻 -->
+* [5.4 Mini App de Telegram](05-arquitectura/miniapp-telegram.md) <!-- 🧑‍💻 🧩 -->
+* [5.5 Smart contracts en TON](05-arquitectura/smart-contracts-ton.md) <!-- 🧑‍💻 -->
+* [5.6 Infraestructura y escalabilidad](05-arquitectura/infraestructura-escalabilidad.md) <!-- 🧑‍💻 👤 -->
+
+## 6. Módulos Web3 del Ecosistema
+* [6.1 Certificados on-chain](06-web3-modulos/certificados-blockchain.md) <!-- 👤 🎓 🎥 🧑‍💻 -->
+* [6.2 NFTs educativos y de acceso](06-web3-modulos/nfts-educativos.md) <!-- 🎓 🎥 🧑‍💻 -->
+* [6.3 LXP: token de recompensa educativa](06-web3-modulos/lxp-token-recompensa.md) <!-- 👤 🎓 🎥 🧑‍💻 -->
+* [6.4 Modelo Learn-to-Earn](06-web3-modulos/learn-to-earn.md) <!-- 👤 🎓 🧩 -->
+* [6.5 Afiliación on-chain](06-web3-modulos/afiliacion-blockchain.md) <!-- 🎥 👤 🧑‍💻 -->
+* [6.6 Métricas on-chain y paneles](06-web3-modulos/metricas-onchain.md) <!-- 👤 🧩 🧑‍💻 -->
+
+## 7. Experiencia de Usuario y Gamificación
+* [7.1 Onboarding de estudiantes](07-ux-gamificacion/onboarding-estudiantes.md) <!-- 🎓 -->
+* [7.2 Onboarding de creadores](07-ux-gamificacion/onboarding-creadores.md) <!-- 🎥 -->
+* [7.3 Niveles, retos y rankings](07-ux-gamificacion/niveles-retos-rankings.md) <!-- 🎓 🎥 -->
+* [7.4 Misiones y recompensas LXP](07-ux-gamificacion/misiones-recompensas.md) <!-- 🎓 🎥 🧩 -->
+* [7.5 Comunidad y networking](07-ux-gamificacion/comunidad-networking.md) <!-- 🎓 🎥 -->
+
+## 8. Roadmap de Producto y Negocio
+* [8.1 Fases del roadmap (MVP → Global)](08-roadmap/fases-roadmap.md) <!-- 👤 🧩 -->
+* [8.2 Roadmap técnico](08-roadmap/roadmap-tecnico.md) <!-- 🧑‍💻 -->
+* [8.3 Hitos clave y métricas por fase](08-roadmap/hitos-metricas.md) <!-- 👤 🧩 -->
+
+## 9. Ecosistema TON y Alianzas
+* [9.1 Por qué construir en TON](09-ecosistema-ton/por-que-ton.md) <!-- 👤 🧑‍💻 -->
+* [9.2 Integración con el ecosistema TON](09-ecosistema-ton/integraciones-ton.md) <!-- 🧑‍💻 -->
+* [9.3 Estrategia de partnerships](09-ecosistema-ton/estrategia-partnerships.md) <!-- 👤 🧩 -->
+* [9.4 Casos de colaboración con creadores Web3](09-ecosistema-ton/casos-creadores-web3.md) <!-- 🎥 👤 -->
+
+## 10. Seguridad, Riesgos y Cumplimiento
+* [10.1 Seguridad técnica](10-seguridad-compliance/seguridad-tecnica.md) <!-- 🧑‍💻 -->
+* [10.2 Riesgos del ecosistema cripto](10-seguridad-compliance/riesgos-cripto.md) <!-- 👤 -->
+* [10.3 Protección de datos y privacidad](10-seguridad-compliance/proteccion-datos.md) <!-- 👤 🎓 🎥 -->
+* [10.4 Políticas para creadores y estudiantes](10-seguridad-compliance/politicas-usuarios.md) <!-- 🎓 🎥 -->
+
+## 11. Guías Prácticas (How-to)
+* [11.1 Crear y lanzar tu primer curso](11-guias-practicas/crear-primer-curso.md) <!-- 🎥 -->
+* [11.2 Lanzar una comunidad privada en Telegram](11-guias-practicas/comunidad-telegram.md) <!-- 🎥 -->
+* [11.3 Configurar precios, cupones y afiliados](11-guias-practicas/precios-y-afiliados.md) <!-- 🎥 -->
+* [11.4 Verificar certificados y NFTs](11-guias-practicas/verificar-certificados-nfts.md) <!-- 🎓 🎥 -->
+* [11.5 Ganar y usar LXP](11-guias-practicas/ganar-usar-lxp.md) <!-- 🎓 -->
+
+## 12. IA + LEARNEX
+* [12.1 Uso de IA en la plataforma](12-ia/uso-ia-plataforma.md) <!-- 👤 🧩 🧑‍💻 -->
+* [12.2 Roadmap de IA educativa](12-ia/roadmap-ia.md) <!-- 👤 🧩 -->
+
+## 13. KPIs, Métricas y Proyecciones
+* [13.1 KPIs de producto y negocio](13-kpis-metricas/kpis-producto-negocio.md) <!-- 👤 🧩 -->
+* [13.2 KPIs Web3 y on-chain](13-kpis-metricas/kpis-web3.md) <!-- 👤 🧑‍💻 -->
+* [13.3 Proyecciones de crecimiento](13-kpis-metricas/proyecciones-crecimiento.md) <!-- 👤 -->
+
+## 14. Glosario y FAQs
+* [14.1 Glosario LEARNEX & Web3](14-glosario-faqs/glosario.md) <!-- 🎓 🎥 -->
+* [14.2 Preguntas frecuentes estudiantes](14-glosario-faqs/faqs-estudiantes.md) <!-- 🎓 -->
+* [14.3 Preguntas frecuentes creadores](14-glosario-faqs/faqs-creadores.md) <!-- 🎥 -->
+* [14.4 Preguntas frecuentes afiliados](14-glosario-faqs/faqs-afiliados.md) <!-- 🎥 -->
